@@ -1,0 +1,17 @@
+{
+  "name": "strml-refine",
+  "owner": {
+    "name": "Samuel Reed",
+    "url": "https://github.com/STRML"
+  },
+  "metadata": {
+    "description": "Global refine skill for Claude Code, Codex, Gemini/Antigravity, and OMP."
+  },
+  "plugins": [
+    {
+      "name": "refine",
+      "source": "./",
+      "description": "Zoom out, beat the median reflex, run sealed blind cross-model collision, and settle real forks before writing code."
+    }
+  ]
+}

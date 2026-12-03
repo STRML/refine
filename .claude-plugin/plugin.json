@@ -1,0 +1,21 @@
+{
+  "name": "refine",
+  "version": "1.0.0",
+  "description": "Zoom out, sharpen taste, run sealed blind cross-model collisions, and settle real design forks before building. Replaces brainstorming and grill-me.",
+  "author": {
+    "name": "Samuel Reed",
+    "url": "https://github.com/STRML"
+  },
+  "repository": "https://github.com/STRML/refine",
+  "license": "MIT",
+  "keywords": [
+    "agent-skill",
+    "brainstorming",
+    "design",
+    "taste",
+    "claude-code",
+    "codex",
+    "gemini",
+    "omp"
+  ]
+}
