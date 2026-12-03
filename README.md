@@ -134,8 +134,10 @@ lead with the insight, picture, or fork.
 
 If you previously ran `superpowers:brainstorming` or `grill-me`, retire or demote them in your harness config (`"superpowers:brainstorming": "user-invocable-only"` in Claude Code `settings.json`, plus any `UserPromptSubmit` pipeline hook) so old triggers do not fight `refine`.
 
-## Provenance
+## Credits & provenance
 
-`refine` was built by running its own process across three model families. An early 5-phase draft went through blind adversarial passes from Codex (`gpt-6.2-sol`, which cut the phase ceremony and supplied the notification-settings subtraction), Claude (`sonnet`, which caught day-30 checklist drift, and `fable`, which supplied the artifact-free entry test, reflex record, sealed blind collision, refusal list, bet loop, and fresh-builder file-tree diff), and Gemini (`Neon`, which synthesized the final skill and cross-harness wiring).
+Inspired by [@rickymetz](https://github.com/rickymetz)'s original `refine` skill, which supplied the sharpest foundation here: turning confident defaults into upfront assumptions ("if you're confident, it's an assumption, not a question"), keeping `(Recommended)` off pure taste calls, and letting code beat stale specs on re-runs.
+
+From there, `refine` was distilled by running its own process across three model families. An early 5-phase draft went through blind adversarial passes from Codex (`gpt-6.2-sol`, which cut the phase ceremony and supplied the notification-settings subtraction), Claude (`sonnet`, which caught day-30 checklist drift, and `fable`, which supplied the artifact-free entry test, reflex record, sealed blind collision, refusal list, bet loop, and fresh-builder file-tree diff), and Gemini (`Neon`, which synthesized the final skill and cross-harness wiring).
 
 Everything in [skills/refine/SKILL.md](skills/refine/SKILL.md) is 75 lines. Read it straight through in two minutes and fork it if you want different defaults.
